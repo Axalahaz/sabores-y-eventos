@@ -44,7 +44,7 @@ Los diagramas BPMN representan los procesos de negocio identificados y permiten 
 
 Se identificaron los actores que interactúan con el sistema, considerando sus responsabilidades y los diferentes niveles de acceso.
 
-![actores](docs/imagenes/actores.png)
+![actores](docs/imagenes/actores.jpg)
 
 ## 📋 Diagramas de Casos de Uso
 
@@ -88,9 +88,9 @@ Los diagramas de secuencia representan las interacciones entre los componentes d
 
 A continuación, se presentan algunas capturas de las interfaces desarrolladas.
 
-![vista_cliente](docs/imagenes/vista_cliente.png)
-![login_backoffice](docs/imagenes/login_backoffice.png)
-![presupuestos](docs/imagenes/presupuestos.png)
-![eventos](docs/imagenes/eventos.png)
-![recetas](docs/imagenes/recetas.png)
+![vista_cliente](docs/imagenes/vista_cliente.jpg)
+![login_backoffice](docs/imagenes/login_backoffice.jpg)
+![presupuestos](docs/imagenes/presupuestos.jpg)
+![eventos](docs/imagenes/eventos.jpg)
+![recetas](docs/imagenes/recetas.jpg)
 
