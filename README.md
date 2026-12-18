@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/imagenes/banner.jpg" width="700">
+</p>
+
 # 🍽️ Sabores & Eventos
 
 **Sistema de gestión y comercialización de servicios gastronómicos para eventos.**
@@ -36,33 +40,46 @@ Se propuso desarrollar un sistema web que permita centralizar la información op
 
 Los diagramas BPMN representan los procesos de negocio identificados y permiten visualizar sus actividades, participantes y flujos de trabajo.
 
-![bpmn_1](docs/imagenes/bpmn_1_flujo_del_cliente.drawio.png)
-![bpmn_2](docs/imagenes/bpmn_2_gestion_comercial.drawio.png)
-
+<p align="center">
+  <img src="./docs/imagenes/bpmn_1_flujo_del_cliente.drawio.png" height="400px" alt="Flujo del cliente">
+  <img src="./docs/imagenes/bpmn_2_gestion_comercial.drawio.png" height="400px" alt="Gestión comercial">
+</p>
 
 ## 👥 Actores del sistema
 
 Se identificaron los actores que interactúan con el sistema, considerando sus responsabilidades y los diferentes niveles de acceso.
 
-![actores](docs/imagenes/actores.jpg)
+<p align="center">
+  <img src="./docs/imagenes/actores.jpg" width="500px" alt="actores.jpg">
+</p>
 
 ## 📋 Diagramas de Casos de Uso
 
 Los diagramas de Casos de Uso representan las funcionalidades contempladas y las interacciones entre los actores y el sistema.
 
-![Diagrama de Casos de Uso](docs/imagenes/casos-de-uso.drawio.png)
+<p align="center">
+  <img src="./docs/imagenes/casos-de-uso.png" height="400px" alt="Diagrama de casos de uso">
+</p>
 
 ## 🔗 Diagramas de Secuencia
 
 Los diagramas de secuencia representan las interacciones entre los componentes del sistema para la ejecución de las principales operaciones.
 
-![diagrama_calcular_costo_de_receta.draw.io](docs/imagenes/diagrama_calcular_costo_de_receta.drawio.png)
-![diagrama_generar_presupuesto_de_evento.draw.io](docs/imagenes/diagrama_generar_presupuesto_de_evento.drawio.png)
-![diagrama_generar_lista_de_compras.draw.io](docs/imagenes/diagrama_generar_lista_de_compras.drawio.png)
+<p align="center">
+  <img src="./docs/imagenes/diagrama_calcular_costo_de_receta.drawio.png" width="600px" alt="diagrama_calcular_costo_de_receta.drawio.png">
+</p>
+<p align="center">
+  <img src="./docs/imagenes/diagrama_generar_presupuesto_de_evento.drawio.png" width="600px" alt="diagrama_generar_presupuesto_de_evento.drawio.png">
+</p>
+<p align="center">
+  <img src="./docs/imagenes/diagrama_generar_lista_de_compras.drawio.png" width="600px" alt="diagrama_generar_lista_de_compras.drawio.png">
+</p>
 
 ## 🔗 Diagrama de Estado
 
-![diagrama_de_estado.draw.io](docs/imagenes/diagrama_de_estado.drawio.png)
+<p align="center">
+  <img src="./docs/imagenes/diagrama_de_estado.drawio.png" height="400px" alt="diagrama_de_estado.drawio.png">
+</p>
 
 ## 🏗️ Arquitectura y tecnologías seleccionadas
 
@@ -88,9 +105,18 @@ Los diagramas de secuencia representan las interacciones entre los componentes d
 
 A continuación, se presentan algunas capturas de las interfaces desarrolladas.
 
-![vista_cliente](docs/imagenes/vista_cliente.jpg)
-![login_backoffice](docs/imagenes/login_backoffice.jpg)
-![presupuestos](docs/imagenes/presupuestos.jpg)
-![eventos](docs/imagenes/eventos.jpg)
-![recetas](docs/imagenes/recetas.jpg)
-
+<p align="center">
+  <img src="./docs/imagenes/vista_cliente.jpg" width="600px" alt="vista_cliente.jpg">
+</p>
+<p align="center">
+  <img src="./docs/imagenes/login_backoffice.jpg" width="600px" alt="login_backoffice.jpg">
+</p>
+<p align="center">
+  <img src="./docs/imagenes/presupuestos.jpg" width="600px" alt="presupuestos.jpg">
+</p>
+<p align="center">
+  <img src="./docs/imagenes/eventos.jpg" width="600px" alt="eventos.jpg">
+</p>
+<p align="center">
+  <img src="./docs/imagenes/recetas.jpg" width="600px" alt="recetas.jpg">
+</p>
