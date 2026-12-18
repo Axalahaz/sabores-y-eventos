@@ -2,15 +2,13 @@
   <img src="docs/imagenes/banner.jpg" width="700">
 </p>
 
-# 🍽️ Sabores & Eventos
-
 **Sistema de gestión y comercialización de servicios gastronómicos para eventos.**
 
-## 📌 Sobre el proyecto
+## Sobre el proyecto
 
 Sabores & Eventos es un proyecto integrador desarrollado en el marco de la materia **Práctica Profesionalizante** de la Tecnicatura Superior en Análisis de Sistemas del **IFTS N.º 4**, mediante una articulación académica con el **IFTS N.º 2**, correspondiente a la Tecnicatura Superior en Emprendimientos Gastronómicos.
 
-## 🔎 Problemática identificada
+## Problemática identificada
 
 A partir del análisis realizado por el equipo, se identificó que la estimación económica de los productos elaborados se basa principalmente en la recuperación del costo de la materia prima utilizada, sin contemplar de manera sistemática otras variables que intervienen en la actividad gastronómica, como mermas de producción, mano de obra, gastos operativos y márgenes de rentabilidad.
 
@@ -25,18 +23,18 @@ Esta situación plantea las siguientes problemáticas potenciales:
 
 En consecuencia, se identificó como problemática principal la falta de herramientas y criterios de gestión que permitan estimar integralmente los costos asociados a la organización de eventos gastronómicos, dificultando la planificación económica y la elaboración de presupuestos consistentes.
 
-## 💡 Solución propuesta
+## Solución propuesta
 
 Se propuso desarrollar un sistema web que permita centralizar la información operativa y comercial del emprendimiento.
 
-### 🎯 Objetivos del proyecto
+### Objetivos del proyecto
 
 - Centralizar la información necesaria para la gestión de los emprendimientos gastronómicos.
 - Mejorar la gestión de costos y presupuestos de los servicios gastronómicos, mediante herramientas que permitan reducir la dependencia de cálculos y registros manuales.
 - Facilitar la comercialización de servicios gastronómicos, permitiendo establecer una interacción entre el emprendimiento y sus clientes sin requerir necesariamente un contacto inicial directo.
 - Establecer diferentes niveles de responsabilidad dentro del emprendimiento.
 
-## 🔄 Modelado de procesos (BPMN)
+## Modelado de procesos (BPMN)
 
 Los diagramas BPMN representan los procesos de negocio identificados y permiten visualizar sus actividades, participantes y flujos de trabajo.
 
@@ -45,7 +43,7 @@ Los diagramas BPMN representan los procesos de negocio identificados y permiten 
   <img src="./docs/imagenes/bpmn_2_gestion_comercial.drawio.png" height="400px" alt="Gestión comercial">
 </p>
 
-## 👥 Actores del sistema
+## Actores del sistema
 
 Se identificaron los actores que interactúan con el sistema, considerando sus responsabilidades y los diferentes niveles de acceso.
 
@@ -53,7 +51,7 @@ Se identificaron los actores que interactúan con el sistema, considerando sus r
   <img src="./docs/imagenes/actores.jpg" width="500px" alt="actores.jpg">
 </p>
 
-## 📋 Diagramas de Casos de Uso
+## Diagramas de Casos de Uso
 
 Los diagramas de Casos de Uso representan las funcionalidades contempladas y las interacciones entre los actores y el sistema.
 
@@ -61,7 +59,7 @@ Los diagramas de Casos de Uso representan las funcionalidades contempladas y las
   <img src="./docs/imagenes/casos-de-uso.png" height="400px" alt="Diagrama de casos de uso">
 </p>
 
-## 🔗 Diagramas de Secuencia
+## Diagramas de Secuencia
 
 Los diagramas de secuencia representan las interacciones entre los componentes del sistema para la ejecución de las principales operaciones.
 
@@ -75,13 +73,13 @@ Los diagramas de secuencia representan las interacciones entre los componentes d
   <img src="./docs/imagenes/diagrama_generar_lista_de_compras.drawio.png" width="600px" alt="diagrama_generar_lista_de_compras.drawio.png">
 </p>
 
-## 🔗 Diagrama de Estado
+## Diagrama de Estado
 
 <p align="center">
   <img src="./docs/imagenes/diagrama_de_estado.drawio.png" height="400px" alt="diagrama_de_estado.drawio.png">
 </p>
 
-## 🏗️ Arquitectura y tecnologías seleccionadas
+## Arquitectura y tecnologías seleccionadas
 
 | Capa | Tecnología |
 |---|---|
@@ -91,7 +89,7 @@ Los diagramas de secuencia representan las interacciones entre los componentes d
 | **Infraestructura / despliegue** | Vercel |
 | **Control de versiones** | GitLab |
 
-## ⚙️ Principales funcionalidades contempladas
+## Principales funcionalidades contempladas
 
 - Gestión de usuarios, roles y autenticación.
 - Administración de insumos, unidades y precios.
@@ -101,7 +99,7 @@ Los diagramas de secuencia representan las interacciones entre los componentes d
 - Gestión de contrataciones y listas de compras.
 - Dashboard de gestión.
 
-## 🖥️ Interfaces del sistema
+## Interfaces del sistema
 
 A continuación, se presentan algunas capturas de las interfaces desarrolladas.
 
